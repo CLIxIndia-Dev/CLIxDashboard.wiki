@@ -13,29 +13,42 @@ New enhancements of CLIxDashboard:
 Issues fixed:
 -------------------------------------------------
  - Landing page gives us the logout link instead of login 
-     - fix : src/components/HeaderComponent.js
+   - repo : clix_dashboard_ui 
+   - file : src/components/HeaderComponent.js
  - Spelling mistake above State Level Visuals in the home page.
-    - fix : src/components/HomeCardsComponent.js
+    - repo : clix_dashboard_ui 
+    - file : src/components/HomeCardsComponent.js
  - The graph does not show properly on normal screen, need to zoom out the screen to see the graph properly.
-    - fix : As part of enhancement.
+    - repo : clix_dashboard_ui 
+    - file : As part of enhancement.
  - The landing page after School Login leads to home page instead of school level dashboard
-    - fix : src/components/HeaderComponent.js
+    - repo : clix_dashboard_ui 
+    - file : src/components/HeaderComponent.js
  - Making dashboard mobile friendly.
-    - fix : In Enhancement. 
+    - repo : clix_dashboard_ui 
+    - file : In Enhancement. 
  - In the landing page under School Level Dashboard, some modifications in text required.
-    - fix : src/components/HomeCardsComponent.js
+    - repo : clix_dashboard_ui 
+    - file : src/components/HomeCardsComponent.js
  - In the landing page under Documentation, spelling of text (visualsations) has to be rectified.
-    - fix : src/components/HomeCardsComponent.js
+    - repo : clix_dashboard_ui 
+    - file : src/components/HomeCardsComponent.js
  - In the sign in page, there must be validation in case of blank CLIx School Id and Password as well as if either one of them is empty or wrong
-    - fix : src/components/LoginPage.js
+    - repo : clix_dashboard_ui 
+    - file : src/components/LoginPage.js
  - In the faq page at the time of landing,two faq question is in open form and rest are in close form. There must be uniformity at the time of page load.  
-    - fix : src/components/FaqPage.js     
+    - repo : clix_dashboard_ui 
+    - file : src/components/FaqPage.js     
  - In the faq page removed the duplicate entry of " How do we check if these numbers are correct ".
-    - fix : src/components/FAQ.js
+    - repo : clix_dashboard_ui 
+    - file : src/components/FAQ.js
  - In the About Section - An image should be added to the text in that particular orientation only which encompasses the overall CLIx Design.
-    - fix : src/components/AboutPage.js
+    - repo : clix_dashboard_ui 
+    - file : src/components/AboutPage.js
  - It should have our social media handles link on the every page as a header similar to the clix.tiss.edu
-    - fix : src/components/thesocialbutton.js
+    - repo : clix_dashboard_ui 
+    - file : src/components/thesocialbutton.js
  - Title name given on tab of section- 
-    - fix : package-lock.json, src/components/AboutPage.js,src/components/ContactPage.js,src/components/FAQ.js,src/components/MainComponent.js c
+    - repo : clix_dashboard_ui 
+    - file : package-lock.json, src/components/AboutPage.js,src/components/ContactPage.js,src/components/FAQ.js,src/components/MainComponent.js c
  
